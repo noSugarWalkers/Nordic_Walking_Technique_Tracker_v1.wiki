@@ -1,9 +1,9 @@
 
-Boot (Long Power Off) ...... IO (Not use)
+Boot (Long Power Off) ...... IO (Power ON)
 ------------------------------------
 |....(BAT connector)...............|
 |..................................|
 |(BAT).............................|
 ------------------------------------
-RESET..................................IO38 (Start/Stop train)
+RESET..................................IO38 (Start/Stop train SHORT + WiFi On/Off LONG)
  
