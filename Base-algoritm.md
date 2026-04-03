@@ -1,3 +1,5 @@
+<img width="2712" height="1492" alt="image" src="https://github.com/user-attachments/assets/99d7e219-de58-44ea-b8e1-6f8d32a866a2" />
+
 Крок починаєтся завжди з фази уколу(PHASE_IMPACT), це постановки палиці під кутом на землю, тобто максимальний поштовх, і він має бути acc > forceThresholdSq * IMPACT_FALL_RATIO. Реагуємо саме на пікове значення.
 В цей момент ми рееструємо:
 
